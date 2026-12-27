@@ -1,0 +1,6 @@
+# 임시 주소(…pages.dev)가 네이버·구글 검색에 나오지 않게 합니다. www.markmon.co.kr 에는 영향이 없습니다.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
